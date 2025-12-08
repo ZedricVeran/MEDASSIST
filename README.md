@@ -1,6 +1,3 @@
-# mediAssist
-Provides verified health information from DOH or WHO PDFs. Uses RAG to answer local health queries.
-
 Create venv:
 python -m venv venv
 
@@ -16,6 +13,6 @@ Ingest the data:
 python src/ingest_docs.py
 
 Run program:
-uvicorn src.main:app --reload --port 8000
+uvicorn src.main:app --reload --port 8080
 
 Open index.html to run chatbot
